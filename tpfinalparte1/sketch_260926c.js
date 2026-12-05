@@ -1,4 +1,4 @@
-//https://youtu.be/2iUi10SeE0w
+https://youtu.be/p5uVZfIND1k video guzzo victoria explicando tp1 
 
 let velocidadAnimacion = 90;
 let tiempo;
@@ -235,13 +235,15 @@ function draw() {
     fill(40, 20, 60, 230);
     rect(200, 100, 400, 250, 20);
     noStroke();
-    
+
     textAlign(CENTER);
-   escribirBloqueDeTexto(fill(255), textSize(22), text("¿A dónde quiere ir?", 400, 140), text("ir a la izquierda", 400, 200), text("ir a la derecha", 400, 260));
-/*    text("¿A dónde quiere ir?", 400, 140);
-    textSize(20);
-    text("ir a la izquierda", 400, 200);
-    text("ir a la derecha", 400, 260);*/
+    escribirBloqueDeTexto(
+      [255],
+      22,
+      ["¿A dónde quiere ir?", 400, 140],
+      ["ir a la izquierda", 400, 200],
+      ["ir a la derecha", 400, 260]
+    );
     textAlign(LEFT);
   }
 
@@ -279,17 +281,22 @@ function draw() {
     textAlign(CENTER);
 
     if (seleccion == "derecha") {
-      escribirBloqueDeTexto(fill(255), textSize(22),text("Final uno: llegaron a la guarida del asesino", 400, 220),text("Hacé clic para continuar", 400, 250));
-     // text("Final uno: llegaron a la guarida del asesino", 400, 220);
+      escribirBloqueDeTexto(
+        [255],
+        22,
+        ["Final uno: llegaron a la guarida del asesino", 400, 220],
+        ["Hacé clic para continuar", 400, 250]
+      );
     }
 
     if (seleccion == "izquierda") {
-       escribirBloqueDeTexto(fill(255), textSize(22),text("Final dos: se encontraron con lobos y murieron", 400, 220),text("Hacé clic para continuar", 400, 250));
-      //text("Final dos: se encontraron con lobos y murieron", 400, 220);
+      escribirBloqueDeTexto(
+        [255],
+        22,
+        ["Final dos: se encontraron con lobos y murieron", 400, 220],
+        ["Hacé clic para continuar", 400, 250]
+      );
     }
-
-    //textSize(16);
-    //text("Hacé clic para continuar", 400, 250);
   }
 
   if (mostrarCreditos) {
@@ -300,18 +307,36 @@ function draw() {
     fill(40, 20, 60, 230);
     rect(275, 330, 250, 60, 15);
     noStroke();
-escribirBloqueDeTexto(fill(255),textSize(30),text("CRÉDITOS", 400, 150), text("Hecho por Julieta Martinez y Victoria Guzzo", 400, 220),text("Comisión: 2", 400, 270),textSize(20),text("VOLVER AL INICIO", 400, 367));
-    
+
+    escribirBloqueDeTexto(
+      [255],
+      30,
+      ["CRÉDITOS", 400, 150],
+      ["Hecho por Julieta Martinez y Victoria Guzzo", 400, 220],
+      ["Comisión: 2", 400, 270]
+    );
+
+    textSize(20);
+    text("VOLVER AL INICIO", 400, 367);
   }
 
   textAlign(LEFT);
 }
-//funciones
-function escribirBloqueDeTexto(color, tamano, x, y){
-    fill(color);
-    textSize(tamano);
-    text("", x, y);
+
+// FUNCIONES
+
+
+function escribirBloqueDeTexto(color, tamano, ...lineas) {
+  fill(...color);
+  textSize(tamano);
+
+  for (let i = 0; i < 3; i++) {
+    if (lineas[i]) {
+      text(lineas[i][0], lineas[i][1], lineas[i][2]);
+    }
+  }
 }
+
 
 function momentoEnLaHistoria() {
   if (frameHistoria == 0) {
@@ -399,8 +424,8 @@ function escribirConversacion() {
 }
 
 function dibujarCajaDeTexto() {
-  fill(queColorDeFill());
-  stroke(queColorDeStroke());
+  fill(...queColorDeFill());
+  stroke(...queColorDeStroke());
   strokeWeight(2);
   rect(30, 280, 340, 100, 20);
   noStroke();
