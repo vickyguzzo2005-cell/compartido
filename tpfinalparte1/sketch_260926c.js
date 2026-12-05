@@ -235,13 +235,13 @@ function draw() {
     fill(40, 20, 60, 230);
     rect(200, 100, 400, 250, 20);
     noStroke();
-    fill(255);
-    textSize(22);
+    
     textAlign(CENTER);
-    text("¿A dónde quiere ir?", 400, 140);
+   escribirBloqueDeTexto(fill(255), textSize(22), text("¿A dónde quiere ir?", 400, 140), text("ir a la izquierda", 400, 200), text("ir a la derecha", 400, 260));
+/*    text("¿A dónde quiere ir?", 400, 140);
     textSize(20);
     text("ir a la izquierda", 400, 200);
-    text("ir a la derecha", 400, 260);
+    text("ir a la derecha", 400, 260);*/
     textAlign(LEFT);
   }
 
@@ -276,45 +276,41 @@ function draw() {
     rect(140, 150, 520, 130, 20);
 
     noStroke();
-    fill(255);
-    textSize(22);
     textAlign(CENTER);
 
     if (seleccion == "derecha") {
-      text("Final uno: llegaron a la guarida del asesino", 400, 220);
+      escribirBloqueDeTexto(fill(255), textSize(22),text("Final uno: llegaron a la guarida del asesino", 400, 220),text("Hacé clic para continuar", 400, 250));
+     // text("Final uno: llegaron a la guarida del asesino", 400, 220);
     }
 
     if (seleccion == "izquierda") {
-      text("Final dos: se encontraron con lobos y murieron", 400, 220);
+       escribirBloqueDeTexto(fill(255), textSize(22),text("Final dos: se encontraron con lobos y murieron", 400, 220),text("Hacé clic para continuar", 400, 250));
+      //text("Final dos: se encontraron con lobos y murieron", 400, 220);
     }
 
-    textSize(16);
-    text("Hacé clic para continuar", 400, 250);
+    //textSize(16);
+    //text("Hacé clic para continuar", 400, 250);
   }
 
   if (mostrarCreditos) {
     background(0);
-    fill(255);
     textAlign(CENTER);
-    textSize(32);
-    text("CRÉDITOS", 400, 150);
-
-    textSize(22);
-    text("Hecho por Julieta Martinez y Victoria Guzzo", 400, 220);
-    text("Comisión: 2", 400, 270);
-
     stroke(255);
     strokeWeight(3);
     fill(40, 20, 60, 230);
     rect(275, 330, 250, 60, 15);
-
     noStroke();
-    fill(255);
-    textSize(20);
-    text("VOLVER AL INICIO", 400, 367);
+escribirBloqueDeTexto(fill(255),textSize(30),text("CRÉDITOS", 400, 150), text("Hecho por Julieta Martinez y Victoria Guzzo", 400, 220),text("Comisión: 2", 400, 270),textSize(20),text("VOLVER AL INICIO", 400, 367));
+    
   }
 
   textAlign(LEFT);
+}
+//funciones
+function escribirBloqueDeTexto(color, tamano, x, y){
+    fill(color);
+    textSize(tamano);
+    text("", x, y);
 }
 
 function momentoEnLaHistoria() {
