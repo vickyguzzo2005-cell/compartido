@@ -35,7 +35,7 @@ class finales {
     text("Hecho por:", 400, 170);
 
     textSize(24);
-    text("guzzo victoria  y julieta martinez", 400, 230);
+    text("Guzzo Victoria  y Julieta Martinez", 400, 230);
 
     textSize(16);
     fill(180);
