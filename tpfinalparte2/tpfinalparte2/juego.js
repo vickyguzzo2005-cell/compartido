@@ -12,10 +12,6 @@ class Juego {
     this.mostrarcuchillo = false;
     this.mostrarguantes = false;
 
-    this.textoinstrucciones = [
-      "Para descubrir quien es o donde esta el asesino, debera encontra 3 pistas CLAVES en 30 segundos"
-    ];
-
     this.textoopciones = [
       "El asesino debe ser el payaso real del circo, y el que murio es la verdadera victima",
       "El asesino debio huir hacia el bosque"
