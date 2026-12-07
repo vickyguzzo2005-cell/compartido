@@ -32,14 +32,14 @@ class Eleccion {
       textSize(16);
       text("¿Cuál es tu conclusión?", 400, 170);
 
-      fill(100, 200, 100);
+      fill(204, 41, 255);
       rect(130, 200, 540, 50);
 
       fill(0);
       textSize(13);
       text(this.juego.textoopciones[0], 400, 225);
 
-      fill(220, 100, 100);
+      fill(204, 41, 255);
       rect(130, 270, 540, 50);
 
       fill(0);
@@ -61,7 +61,7 @@ class Eleccion {
 
       fill(0);
       textAlign(CENTER, CENTER);
-      textSize(20);
+      textSize(15);
 
       if (this.respuesta) {
         text(this.juego.textofinal[0], 400, 180);
