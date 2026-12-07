@@ -16,7 +16,10 @@ class inicio {
     textAlign(CENTER, CENTER);
     textSize(32);
     text("Misterio en la Cabaña", 400, 100);
-
+   
+    textSize(16);
+    text("Para descubrir quien es o donde esta el asesino, deberas encontrar 3 pistas CLAVES en 30 segundos",400,200);
+    
     fill(80, 160, 80);
     rect(300, 270, 200, 60, 8);
 
