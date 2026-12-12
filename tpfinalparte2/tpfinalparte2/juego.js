@@ -19,7 +19,7 @@ class Juego {
 
     this.textofinal = [
       "GANASTE: al descubrir quien fue el verdadero asesino, pudieron identificarlo y atraparlo",
-      "Perdiste: al querer seguir al asesino al bosque, se encontraron con los lobos y su destino fue la muerte"
+      "PERDISTE: al seguir al asesino al bosque, se encontraron con los lobos y su destino fue la muerte"
     ];
 
     this.tem = new tiempo(this);
